@@ -1,0 +1,1 @@
+# aiassistant-training-deepak-singh
